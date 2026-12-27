@@ -52,6 +52,10 @@ If you encounter a problem, open an issue on the GitHub Issues page and include:
 - Launcher version.
 - A description of the problem.
 - Relevant screenshots or logs.
+## Something to note
+- It may flag the .exe file
+- This mod launcher assumes you have UE4SS installed
+  
 
 ## Credits
 
