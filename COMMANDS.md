@@ -300,10 +300,10 @@ The inspection commands are primarily for debugging. Results can be found in `UE
 | Problem | What to try |
 | --- | --- |
 | The slash key does nothing. | Confirm the native console version is installed as `AWModMenu/Scripts/main.lua` and enabled in UE4SS. Restart the game. |
-| `aw help` says the command is unknown. | Make sure the native console version loaded; look for `[AWConsole] Loaded.` in UE4SS.log. |
+| `aw help` says the command is . | Make sure the native console version loaded; look for `[AWConsole] Loaded.` in UE4SS.log. |
 | `Start a level first` | Enter a playable level before running gameplay commands. |
-| `Unknown anomaly` | Run `aw entities` and copy a selector exactly. |
-| `Unknown room` | Run `aw rooms` and use a valid room name or ID. |
+| ` anomaly` | Run `aw entities` and copy a selector exactly. |
+| ` room` | Run `aw rooms` and use a valid room name or ID. |
 | `No inactive eligible ... instance` | The requested type may not be available, may already be active or may not match your requested room. Try another type or omit the room. |
 | `Event called ... actual room unverified` | The spawn event was called, but its actual location was not confirmed. |
 | Camera is stuck in preview. | Run `aw camera restore`. |
