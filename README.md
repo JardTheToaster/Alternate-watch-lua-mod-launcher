@@ -57,7 +57,7 @@ If you encounter a problem, open an issue on the GitHub Issues page and include:
 - This mod launcher assumes you have UE4SS installed
 - if you are skeptical https://www.virustotal.com/gui/file/79c661bba9d5fa9f960401117d2521dde637b693d745aeffd6a88f96ca0ea52d
 - alot of this stuff isnt generalised yet (for example picture is imagery)
-  
+## Look in releases on how to use the mods
 
 ## Credits
 
