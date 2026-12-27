@@ -52,8 +52,8 @@ If you encounter a problem, open an issue on the GitHub Issues page and include:
 - Launcher version.
 - A description of the problem.
 - Relevant screenshots or logs.
-## Something to note
-- It may flag the .exe file
+## Something to note / anti-virus / security stuff
+- It may flag the .exe file as a virus because the app is unsigned
 - This mod launcher assumes you have UE4SS installed
   
 
