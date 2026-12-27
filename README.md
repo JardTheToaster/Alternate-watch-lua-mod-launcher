@@ -36,7 +36,7 @@ Visit the **[Releases](../../releases)** page to download the latest version.
 
 ## Requirements
 
-- Windows PC.
+- windows pc that isnt a potato
 - Alternate Watch.
 - Compatible UE4SS installation.
 
